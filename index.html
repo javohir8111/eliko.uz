@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliko.uz | Premium Men's Clothing</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="music1.m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Initial Start Overlay to unlock audio -->
+    <div id="start-overlay" class="overlay">
+        <div class="start-content">
+            <h1 class="brand-title">ELIKO.UZ</h1>
+            <p class="brand-subtitle">Premium Men's Wear</p>
+            <button id="start-btn" class="glow-on-hover">Do'konga tashrif buyuring</button>
+        </div>
+    </div>
+
+    <!-- Intro View (Videos & 3D Animated Text) -->
+    <div id="intro-view" class="view hidden">
+        <video id="vid1" class="fullscreen-bg" playsinline muted>
+            <source src="vidio1.mp4" type="video/mp4">
+        </video>
+        <video id="vid2" class="fullscreen-bg hidden" playsinline muted loop>
+            <source src="vidio2.mp4" type="video/mp4">
+        </video>
+
+        <!-- 3D Animated Overlay Text -->
+        <div id="floating-text-container" class="floating-text-container hidden">
+            <h2 class="floating-text 3d-text-1">Bizning Eliko.uz do'konimizda</h2>
+            <h2 class="floating-text 3d-text-2">Erkaklar premium kiyimlari sotiladi</h2>
+        </div>
+
+        <div id="intro-ui" class="ui-layer hidden">
+            <h1 class="brand-title-small">ELIKO</h1>
+            <!-- Now a link to dashboard.html -->
+            <a href="dashboard.html" id="go-dashboard-btn" class="glow-on-hover"
+                style="text-decoration: none; display: inline-block;">Vizitkaga O'tish</a>
+        </div>
+    </div>
+
+    <!-- Three.js is not strictly needed on index unless user wants particles over video, 
+         but keeping app.js for audio and video logic. -->
+    <script src="app.js"></script>
+</body>
+
+</html>
