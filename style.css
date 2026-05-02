@@ -179,11 +179,11 @@ h1, h2, h3, .brand-title, .brand-title-small, .logo, .founder-name {
     transform-style: preserve-3d;
 }
 
-.3d-text-1 { 
+.text-3d-1 { 
     font-size: 3.5rem; 
     animation-delay: 0s; 
 }
-.3d-text-2 { 
+.text-3d-2 { 
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 1.8rem; 
@@ -192,7 +192,7 @@ h1, h2, h3, .brand-title, .brand-title-small, .logo, .founder-name {
     text-shadow: 0 5px 15px rgba(0,0,0,0.9);
     animation-delay: -2s; 
 }
-.3d-text-3 { 
+.text-3d-3 { 
     font-size: 2.2rem; 
     color: var(--gold); 
     animation-delay: -4s; 
@@ -356,12 +356,51 @@ h1, h2, h3, .brand-title, .brand-title-small, .logo, .founder-name {
 }
 .map-btn:hover { background: var(--gold-light); box-shadow: 0 0 20px rgba(212, 175, 55, 0.5); transform: translateY(-2px); }
 
-/* Responsive */
+/* Mobile Optimization */
 @media (max-width: 768px) {
-    .luxury-card { padding: 30px 20px; }
-    .social-buttons { flex-direction: column; }
-    .brand-title { font-size: 3rem; }
-    .floating-text { font-size: 1.8rem; }
+    /* Dash Nav */
+    .dash-nav { padding: 10px 15px; }
+    .dash-nav .logo { font-size: 1.2rem; }
+    .icon-btn { width: 35px; height: 35px; font-size: 1rem; }
+
+    /* Index Floating Text */
+    .brand-title { font-size: 2.2rem; letter-spacing: 2px; }
+    .brand-title-small { font-size: 1.8rem; letter-spacing: 5px; }
+    .floating-text { letter-spacing: 2px; margin-bottom: 15px; }
+    .text-3d-1 { font-size: 2rem; }
+    .text-3d-2 { font-size: 1.2rem; }
+    .text-3d-3 { font-size: 1.4rem; }
+
+    /* Luxury Card Container */
+    .luxury-card-container { padding: 10px; }
+    .luxury-card { 
+        padding: 25px 15px; 
+        margin-top: 5px;
+        margin-bottom: 20px;
+        border-radius: 15px;
+    }
+
+    /* Founder Section */
+    .avatar-ring { width: 100px; height: 100px; }
+    .founder-name { font-size: 1.3rem; letter-spacing: 1px; }
+    .founder-bio { font-size: 0.85rem; }
+    
+    /* Buttons */
+    .social-buttons { flex-direction: column; gap: 8px; }
+    .social-btn { padding: 10px; font-size: 0.85rem; }
+    .phone-btn { padding: 12px; font-size: 1rem; }
+    .map-btn { padding: 12px; font-size: 0.9rem; }
+    
+    /* Start Overlay */
+    .glow-on-hover { padding: 12px 25px; font-size: 0.9rem; }
+}
+
+@media (max-width: 380px) {
+    .text-3d-1 { font-size: 1.6rem; }
+    .text-3d-2 { font-size: 1rem; }
+    .text-3d-3 { font-size: 1.1rem; }
+    .founder-name { font-size: 1.1rem; }
+    .dash-nav .logo { font-size: 1rem; }
 }
 
 /* Animations */
